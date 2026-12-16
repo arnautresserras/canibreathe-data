@@ -3,7 +3,7 @@
   "source": "PIA — Punt d'Informació Aerobiològica (aerobiologia.cat), CC BY-NC-SA 4.0",
   "note": "Raw API payloads, verbatim. The weekly forecast is one level (0-4) plus a trend symbol per taxon; the taxon set varies week to week.",
   "date": "2026-12-16",
-  "fetchedAtUtc": "2026-12-16T01:03:49.179Z",
+  "fetchedAtUtc": "2026-12-16T15:55:20.754Z",
   "stationMeta": {
     "bellaterra": {
       "lat": 41.500604,

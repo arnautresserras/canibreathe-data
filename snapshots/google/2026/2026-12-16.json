@@ -3,7 +3,7 @@
   "source": "Google Pollen API",
   "note": "plantsDescription=false. Forecast horizon 5 days from 2026-12-16.",
   "date": "2026-12-16",
-  "fetchedAtUtc": "2026-12-16T01:03:49.179Z",
+  "fetchedAtUtc": "2026-12-16T15:55:20.754Z",
   "stations": {
     "bellaterra": {
       "ok": true,
@@ -57,22 +57,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -142,19 +127,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -167,22 +140,7 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Grass"
               },
               {
                 "code": "TREE",
@@ -205,22 +163,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -266,19 +209,7 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Grasses"
               },
               {
                 "code": "RAGWEED",
@@ -290,19 +221,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -436,7 +355,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -505,7 +439,19 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -670,22 +616,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -755,19 +686,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -780,22 +699,7 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Grass"
               },
               {
                 "code": "TREE",
@@ -818,22 +722,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -879,19 +768,7 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Grasses"
               },
               {
                 "code": "RAGWEED",
@@ -903,19 +780,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -1049,7 +914,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -1118,7 +998,19 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -1245,7 +1137,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -1268,22 +1175,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -1329,19 +1221,7 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
+                "displayName": "Grasses",
                 "inSeason": false,
                 "indexInfo": {
                   "code": "UPI",
@@ -1354,6 +1234,18 @@
                     "blue": 0.22745098
                   }
                 }
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -1389,22 +1281,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -1462,19 +1339,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -1581,7 +1446,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -1650,7 +1530,19 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -1815,22 +1707,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -1900,19 +1777,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -1941,287 +1806,6 @@
                 "healthRecommendations": [
                   "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
                 ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 18
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 19
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
-                "displayName": "Grass"
               },
               {
                 "code": "TREE",
@@ -2290,7 +1874,261 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 18
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 19
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -2455,22 +2293,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -2540,19 +2363,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -2603,22 +2414,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -2688,19 +2484,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -2834,7 +2618,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -2903,7 +2702,19 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -3393,7 +3204,22 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass"
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
               },
               {
                 "code": "TREE",
@@ -3462,7 +3288,19 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -3627,22 +3465,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -3712,19 +3535,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -3753,287 +3564,6 @@
                 "healthRecommendations": [
                   "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
                 ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 18
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 19
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
-                "displayName": "Grass"
               },
               {
                 "code": "TREE",
@@ -4102,7 +3632,261 @@
               },
               {
                 "code": "GRAMINALES",
-                "displayName": "Grasses"
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 18
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 19
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
@@ -4626,148 +4410,6 @@
             "pollenTypeInfo": [
               {
                 "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": true,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 0,
-                  "category": "None",
-                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
-                  "color": {}
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": true,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 0,
-                  "category": "None",
-                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
-                  "color": {}
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 17
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
                 "displayName": "Grass"
               },
               {
@@ -4788,22 +4430,7 @@
               },
               {
                 "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
+                "displayName": "Weed"
               }
             ],
             "plantInfo": [
@@ -4858,19 +4485,7 @@
               },
               {
                 "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
+                "displayName": "Mugwort"
               }
             ]
           },
@@ -4878,149 +4493,7 @@
             "date": {
               "year": 2026,
               "month": 12,
-              "day": 18
-            },
-            "pollenTypeInfo": [
-              {
-                "code": "GRASS",
-                "displayName": "Grass",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "TREE",
-                "displayName": "Tree",
-                "inSeason": true,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 0,
-                  "category": "None",
-                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
-                  "color": {}
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              },
-              {
-                "code": "WEED",
-                "displayName": "Weed",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                },
-                "healthRecommendations": [
-                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
-                ]
-              }
-            ],
-            "plantInfo": [
-              {
-                "code": "HAZEL",
-                "displayName": "Hazel",
-                "inSeason": true,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 0,
-                  "category": "None",
-                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
-                  "color": {}
-                }
-              },
-              {
-                "code": "ASH",
-                "displayName": "Ash"
-              },
-              {
-                "code": "COTTONWOOD",
-                "displayName": "Cottonwood"
-              },
-              {
-                "code": "OAK",
-                "displayName": "Oak"
-              },
-              {
-                "code": "PINE",
-                "displayName": "Pine"
-              },
-              {
-                "code": "BIRCH",
-                "displayName": "Birch"
-              },
-              {
-                "code": "OLIVE",
-                "displayName": "Olive"
-              },
-              {
-                "code": "GRAMINALES",
-                "displayName": "Grasses",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              },
-              {
-                "code": "RAGWEED",
-                "displayName": "Ragweed"
-              },
-              {
-                "code": "ALDER",
-                "displayName": "Alder"
-              },
-              {
-                "code": "MUGWORT",
-                "displayName": "Mugwort",
-                "inSeason": false,
-                "indexInfo": {
-                  "code": "UPI",
-                  "displayName": "Universal Pollen Index",
-                  "value": 1,
-                  "category": "Very Low",
-                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
-                  "color": {
-                    "green": 0.61960787,
-                    "blue": 0.22745098
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "date": {
-              "year": 2026,
-              "month": 12,
-              "day": 19
+              "day": 17
             },
             "pollenTypeInfo": [
               {
@@ -5089,6 +4562,209 @@
               {
                 "code": "GRAMINALES",
                 "displayName": "Grasses"
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 18
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass"
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": true,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 0,
+                  "category": "None",
+                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
+                  "color": {}
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": true,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 0,
+                  "category": "None",
+                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
+                  "color": {}
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses"
+              },
+              {
+                "code": "RAGWEED",
+                "displayName": "Ragweed"
+              },
+              {
+                "code": "ALDER",
+                "displayName": "Alder"
+              },
+              {
+                "code": "MUGWORT",
+                "displayName": "Mugwort"
+              }
+            ]
+          },
+          {
+            "date": {
+              "year": 2026,
+              "month": 12,
+              "day": 19
+            },
+            "pollenTypeInfo": [
+              {
+                "code": "GRASS",
+                "displayName": "Grass",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "TREE",
+                "displayName": "Tree",
+                "inSeason": true,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 0,
+                  "category": "None",
+                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
+                  "color": {}
+                },
+                "healthRecommendations": [
+                  "Pollen levels are very low right now. It's a great day to enjoy the outdoors!"
+                ]
+              },
+              {
+                "code": "WEED",
+                "displayName": "Weed"
+              }
+            ],
+            "plantInfo": [
+              {
+                "code": "HAZEL",
+                "displayName": "Hazel",
+                "inSeason": true,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 0,
+                  "category": "None",
+                  "indexDescription": "Pollen levels are very low and are not likely to trigger allergic reactions",
+                  "color": {}
+                }
+              },
+              {
+                "code": "ASH",
+                "displayName": "Ash"
+              },
+              {
+                "code": "COTTONWOOD",
+                "displayName": "Cottonwood"
+              },
+              {
+                "code": "OAK",
+                "displayName": "Oak"
+              },
+              {
+                "code": "PINE",
+                "displayName": "Pine"
+              },
+              {
+                "code": "BIRCH",
+                "displayName": "Birch"
+              },
+              {
+                "code": "OLIVE",
+                "displayName": "Olive"
+              },
+              {
+                "code": "GRAMINALES",
+                "displayName": "Grasses",
+                "inSeason": false,
+                "indexInfo": {
+                  "code": "UPI",
+                  "displayName": "Universal Pollen Index",
+                  "value": 1,
+                  "category": "Very Low",
+                  "indexDescription": "People with very high allergy to pollen are likely to experience symptoms",
+                  "color": {
+                    "green": 0.61960787,
+                    "blue": 0.22745098
+                  }
+                }
               },
               {
                 "code": "RAGWEED",
