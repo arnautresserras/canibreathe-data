@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "source": "PIA — Punt d'Informació Aerobiològica (aerobiologia.cat), CC BY-NC-SA 4.0",
+  "note": "Raw API payloads, verbatim. The weekly forecast is one level (0-4) plus a trend symbol per taxon; the taxon set varies week to week.",
+  "date": "2026-12-28",
+  "fetchedAtUtc": "2026-12-28T14:07:12.312Z",
+  "stationMeta": {},
+  "stations": {
+    "bellaterra": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "barcelona": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "girona": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "lleida": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "manresa": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "roquetes": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "tarragona": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "vielha": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    },
+    "balears": {
+      "ok": false,
+      "error": "HTTP 520",
+      "httpStatus": null
+    }
+  }
+}
